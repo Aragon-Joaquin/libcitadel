@@ -1,6 +1,6 @@
 
-#ifndef _CITADEL_INTERNAL_TYPE_H
-#define _CITADEL_INTERNAL_TYPE_H
+#ifndef _CITADEL_TYPE_H
+#define _CITADEL_TYPE_H
 
 typedef void* any;
 
@@ -10,4 +10,4 @@ typedef enum { FALSE, TRUE } bool;
 // useful for default option structs
 typedef enum { T_FALSE, T_TRUE, T_MAYBE } ternary_bool;
 
-#endif /* ifndef _CITADEL_INTERNAL_TYPES */
+#endif /* ifndef _CITADEL_TYPE */
