@@ -3,7 +3,7 @@
 
 #include <stddef.h>
 
-#include "types.h"
+#include "../types.h"
 
 typedef struct {
   size_t cap;
@@ -11,11 +11,11 @@ typedef struct {
   any* data;
 } vector_t;
 
-bool vector_init(vector_t* v);
-bool vector_append(vector_t* v, any item);
+is_ok vector_init(vector_t* v);
+is_ok vector_append(vector_t* v, any item);
 inline any vector_at(vector_t* v, size_t index);
 any vector_pop(vector_t* v);
-bool vector_push(vector_t* v, any item);
+is_ok vector_push(vector_t* v, any item);
 void vector_free(vector_t* v);
 
 #endif

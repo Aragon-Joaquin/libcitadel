@@ -1,0 +1,7 @@
+- [ ] do arena allocators
+- [ ] redo circular buffers
+- [ ] do some net abstraction
+- [ ] do string manipulation
+- [ ] more dsa
+  - [ ] hashmap
+  - [ ] linkedlist

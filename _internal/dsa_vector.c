@@ -6,7 +6,7 @@
 #include "types.h"
 #define DEFAULT_CAP 10
 
-bool vector_init(vector_t* v) {
+is_ok vector_init(vector_t* v) {
   any* data = calloc(DEFAULT_CAP, sizeof(any));
   if (!data) return FALSE;
 
@@ -16,7 +16,7 @@ bool vector_init(vector_t* v) {
   return TRUE;
 }
 
-bool vector_append(vector_t* v, any item) {
+is_ok vector_append(vector_t* v, any item) {
   if (!v) return FALSE;
 
   if (v->len >= v->cap) {
@@ -41,7 +41,7 @@ any vector_pop(vector_t* v) {
   return d;
 }
 
-bool vector_push(vector_t* v, any item) {
+is_ok vector_push(vector_t* v, any item) {
   if (!v) return FALSE;
   if (!vector_append(v, item)) return FALSE;
 
