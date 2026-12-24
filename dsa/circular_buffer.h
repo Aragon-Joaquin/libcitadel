@@ -13,12 +13,12 @@ typedef struct {
   uint16_t head;
   uint16_t tail;
   uint16_t count;
-} CircularBuffer;
+} circular_buffer_t;
 
-void circular_buffer_init(CircularBuffer* cb);
-is_ok circular_buffer_push(CircularBuffer* cb, any data);
-any circular_buffer_pop(CircularBuffer* cb);
-any circular_buffer_peek(CircularBuffer* cb);
-bool circular_buffer_is_full(CircularBuffer* cb);
-bool circular_buffer_is_empty(CircularBuffer* cb);
+void circular_buffer_init(circular_buffer_t* cb);
+is_ok circular_buffer_push(circular_buffer_t* cb, any data);
+any circular_buffer_pop(circular_buffer_t* cb);
+any circular_buffer_peek(circular_buffer_t* cb);
+bool circular_buffer_is_full(circular_buffer_t* cb);
+bool circular_buffer_is_empty(circular_buffer_t* cb);
 #endif
