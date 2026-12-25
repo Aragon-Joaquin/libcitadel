@@ -19,10 +19,11 @@ is_ok vector_append(vector_t* v, any item) {
   if (!v) return FALSE;
 
   if (v->len >= v->cap) {
-    v->cap *= 2;
-    any* new_v = realloc(v->data, v->cap * sizeof(any));
+    size_t new_cap = (v->cap <= 0) ? DEFAULT_CAP : v->cap * 2;
+    any* new_v = realloc(v->data, new_cap * sizeof(any));
     if (!new_v) return FALSE;
     v->data = new_v;
+    v->cap = new_cap;
   }
   v->data[v->len++] = item;
   return TRUE;
