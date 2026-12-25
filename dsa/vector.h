@@ -3,7 +3,7 @@
 
 #include <stddef.h>
 
-#include "../types.h"
+#include "../citadel_types.h"
 
 typedef struct {
   size_t cap;

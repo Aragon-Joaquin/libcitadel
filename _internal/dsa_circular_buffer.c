@@ -2,7 +2,6 @@
 #include <unistd.h>
 
 #include "dsa/circular_buffer.h"
-#include "types.h"
 
 void circular_buffer_init(circular_buffer_t* cb) {
   cb->head = 0;

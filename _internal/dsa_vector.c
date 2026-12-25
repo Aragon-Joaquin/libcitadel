@@ -3,7 +3,6 @@
 #include <stdlib.h>
 
 #include "dsa/vector.h"
-#include "types.h"
 #define DEFAULT_CAP 10
 
 is_ok vector_init(vector_t* v) {

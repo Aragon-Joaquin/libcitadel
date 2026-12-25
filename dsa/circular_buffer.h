@@ -4,7 +4,7 @@
 #include <stddef.h>
 #include <stdint.h>
 
-#include "../types.h"
+#include "../citadel_types.h"
 
 #define CIRCULAR_BUFFER_SIZE 100
 
